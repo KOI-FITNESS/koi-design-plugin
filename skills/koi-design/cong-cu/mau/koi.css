@@ -1,0 +1,23 @@
+/* Nền chung cho mọi thiết kế ấn phẩm KOI (poster, banner, bài đăng, standee).
+   Màu = bộ nhận diện KOI (giống koi-slides + KOI APP), chữ Be Vietnam Pro. Thiết kế nạp file này bằng
+   <link rel="stylesheet" href="{{CC}}/mau/koi.css"> */
+@font-face { font-family: 'Be Vietnam Pro'; font-weight: 400; src: url('../fonts/BeVietnamPro-Regular.ttf'); }
+@font-face { font-family: 'Be Vietnam Pro'; font-weight: 600; src: url('../fonts/BeVietnamPro-SemiBold.ttf'); }
+@font-face { font-family: 'Be Vietnam Pro'; font-weight: 700; src: url('../fonts/BeVietnamPro-Bold.ttf'); }
+:root {
+  --ink: #221F20;      /* đen KOI */
+  --paper: #F6F1E8;    /* giấy sáng */
+  --beige: #E2D2B4;
+  --brown: #7D3F0F;    /* nâu đất */
+  --energy: #DC6E2D;   /* màu nhấn duy nhất, mỗi ấn phẩm 1 điểm nhấn */
+  --white: #FFFFFF;
+  --muted: #5E5650;    /* chữ phụ trên nền sáng */
+  --muted-d: #C9BFB2;  /* chữ phụ trên nền tối */
+  --f: 'Be Vietnam Pro', Roboto, Arial, sans-serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 100%; height: 100%; overflow: hidden; }
+body { font-family: var(--f); color: var(--ink); background: var(--paper); -webkit-font-smoothing: antialiased; text-rendering: geometricPrecision; }
+img { display: block; }
+.anh-phu { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.logo { object-fit: contain; }

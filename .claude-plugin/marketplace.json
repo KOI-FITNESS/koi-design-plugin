@@ -1,0 +1,13 @@
+{
+  "name": "koi",
+  "description": "Plugin nội bộ KOI Fitness & Wellness cho Claude Code.",
+  "owner": { "name": "KOI Fitness & Wellness" },
+  "plugins": [
+    {
+      "name": "koi-design",
+      "source": "./",
+      "description": "Thiết kế ấn phẩm đúng nhận diện KOI: poster, banner, bài đăng, in ấn.",
+      "version": "1.0.0"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<!-- Mẫu: ảnh club phủ kín + khối chữ dưới. Chép sang thư mục thiết kế rồi sửa. Mỗi chữ / ảnh sửa tay được phải có data-sua / data-anh. -->
+<meta name="kho" content="1080x1350">
+<title>Poster KOI</title>
+<link rel="stylesheet" href="{{CC}}/mau/koi.css">
+<style>
+  body { background: var(--ink); color: var(--paper); position: relative; }
+  .lop-toi { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(34,31,32,0) 35%, rgba(34,31,32,.92) 72%); }
+  .logo { position: absolute; left: 72px; top: 64px; width: 150px; height: 92px; }
+  .khoi { position: absolute; left: 72px; right: 72px; bottom: 72px; display: flex; flex-direction: column; gap: 24px; }
+  .nhan { font-size: 26px; font-weight: 600; letter-spacing: 4px; text-transform: uppercase; color: var(--energy); }
+  h1 { font-size: 104px; font-weight: 700; line-height: 1.05; letter-spacing: -2px; }
+  .phu { font-size: 34px; line-height: 1.4; color: var(--beige); max-width: 820px; }
+  .chan { display: flex; justify-content: space-between; align-items: center; margin-top: 16px; padding-top: 28px; border-top: 1px solid rgba(226,210,180,.3); font-size: 28px; }
+  .chan b { color: var(--energy); font-weight: 700; }
+</style>
+</head>
+<body>
+  <img class="anh-phu" data-anh="nen" src="nen.jpg" alt="Club KOI Fitness">
+  <div class="lop-toi"></div>
+  <img class="logo" src="{{CC}}/logo/logo-trang.png" alt="KOI Fitness &amp; Wellness">
+  <div class="khoi">
+    <p class="nhan" data-sua="nhan">KOI Fitness</p>
+    <h1 data-sua="tieu-de">Tiêu đề ngắn,<br>2 dòng là đủ</h1>
+    <p class="phu" data-sua="phu">Một câu nói rõ người xem được gì.</p>
+    <div class="chan"><span data-sua="hanh-dong">Hotline <b>0703 602 602</b></span><span data-sua="dia-chi">Tên club</span></div>
+  </div>
+</body>
+</html>
