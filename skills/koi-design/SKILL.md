@@ -27,6 +27,7 @@ Skill thiết kế ấn phẩm cho nhân viên KOI. Trả lời tiếng Việt, 
   - Không ghi tên câu lạc bộ khác (đối thủ); cần thì ghi "quy đổi hội viên câu lạc bộ khác".
   - Không dùng gạch dài (em dash). Khẩu hiệu: "Thân Khỏe - Trí Sáng - Tâm An".
 - Không "mùi AI": không gradient tím xanh, kính mờ, hình 3D minh hoạ, emoji thay icon, thẻ lồng thẻ.
+- Dịp lễ: được thêm bộ màu mùa bên cạnh màu KOI. Noel thêm đỏ #C8312B, xanh thông #1E6B46, vàng kim #E6BE6E (kim tuyến, viền, nơ); cam vẫn là điểm nhấn chính. Ảnh trang trí dùng ảnh thật, không vẽ ông già Noel / linh vật. Hiệu ứng trang trí (tuyết, kim tuyến lấp lánh, pháo giấy) chỉ dùng trong dịp lễ.
 
 ## Bước 1: hỏi ngắn (chỉ câu chưa rõ, tối đa 4, gộp 1 lượt)
 
